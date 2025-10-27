@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Legacy Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Additional styles */
+        .container {
+            text-align: center;
+        }
+
+        /* Responsive styling */
+        @media screen and (max-width: 600px) {
+            .content h1 {
+                font-size: 50px;
+            }
+            .content .btn {
+                padding: 12px 40px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="front">
+        <nav>
+            <img src="logo.png" alt="Logo" class="logo">
+            <ul>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">How it works</a></li>
+                <li><a href="#">Privacy</a></li>
+            </ul>
+            <div>
+                <a href="#" onclick="openModal('loginModal')" class="login-btn anim">Log in</a>  
+                <a href="#" onclick="openModal('signupModal')" class="signup-btn anim">Sign up</a>
+            </div>      
+        </nav>  
+        <div class="content">
+            <h1 class="anim">DIGITAL<br>LEGACY<br>PLANNER<br> </h1><br>     
+            <a href="#" class="btn anim">Read More</a>
+        </div> 
+    </div>
+  
+    <div id="loginModal" class="modal">
+        <span onclick="closeModal('loginModal')" class="close" title="Close Modal">&times;</span>
+        <form class="modal-content animate" action="/login" method="post">
+            <div class="container">
+                <h1>Login</h1>
+                <label for="uname"><b>Username</b></label>
+                <input type="text" placeholder="Enter Username" name="uname" required>
+        
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+                    
+                <button type="submit" class="btn">Login</button>
+                <label>
+                    <input type="checkbox" checked="checked" name="remember"> Remember me
+                </label>
+                <span class="psw">Forgot <a href="#">password?</a></span>
+            </div>
+        </form>
+    </div>
+    
+    <div id="signupModal" class="modal">
+        <span onclick="closeModal('signupModal')" class="close" title="Close Modal">&times;</span>
+        <form class="modal-content animate" action="/signup" method="post">
+            <div class="container">
+                <h1>Sign Up</h1>
+                <label for="fstname"><b>First Name</b></label>
+                <input type="text" placeholder="Enter First Name" name="fstname" required>
+
+                <label for="lstname"><b>Last Name</b></label>
+                <input type="text" placeholder="Enter Last Name" name="lstname" required>
+                
+                <label for="phone"><b>Contact Number</b></label>
+                <input type="text" placeholder="Enter Contact Number" name="phone" required>
+ 
+                <label for="email"><b>Email</b></label>
+                <input type="text" placeholder="Enter Email" name="email" required>
+
+                
+                <label for="DOB"><b>Date Of Birth</b></label>
+                <input type="text" placeholder="Enter Date Of Birth" name="DOB" required>
+                
+                
+                <label for="bplace"><b>Birth Place</b></label>
+                <input type="text" placeholder="Enter Birth Place" name="bplace" required>
+
+                <label for="add"><b>Address</b></label>
+                <input type="text" placeholder="Enter resedential Address" name="add" required>
+        
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+        
+                <label for="psw-repeat"><b>Repeat Password</b></label>
+                <input type="password" placeholder="Repeat Password" name="psw-repeat" required>
+                    
+                <button type="submit" class="btn">Sign Up</button>
+                <label>
+                    <input type="checkbox" checked="checked" name="remember"> Remember me
+                </label>
+            </div>
+        </form>
+    </div>
+  
+    <script>
+        // Open modal
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "block";
+        }
+
+        // Close modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
+<h1>WHAT IS DIGITAL LEGACY???</h1><br>
+<p>A digital legacy is the digital information that is available about someone following their death. Someone’s digital legacy is often shaped by interactions the person made and information that they created before they died. This might include their social media profiles, online conversations, photos, videos, gaming profiles and their website or blog. 
+
+Someone’s digital legacy can also be informed by content that is created or co-created by others. This may include interactions that have occurred on someone else’s social media wall or stream. Someone’s digital legacy might be informed by what others have posted online about the person in a newspaper, blog or external website. A digital legacy can be altered, edited and changed before, during or after someone’s death.</p>
+<br><h3>Do you understand the term ‘Digital Legacy’?</h3><br>
+<p>The Digital Legacy Association’s annual digital death survey explores society’s attitudes towards death, bereavement, technology and the internet. Our research indicates that the awareness around the term ‘digital legacy’ has increased significantly over the last few years.</p>
+<br><br>
+<img src="img2.jpg" alt="Image 1" class="image"><br><br>
+<p><b>The Digital Legacy Association believe that only once someone understands the value of their own digital legacy will they be motivated to make suitable plans for it.</b></p>
+<br><br><br><h2>DIGITAL LEGACY PLANNING</h2><br><br>
+<p>There are a number of ways in which we can make plans for our digital legacy and the digital assets that are contained within online accounts and digital devices. This might include granting access to devices (computers, mobile phones etc) to one or more trusted person(s). Granting access might help ensure that photos, videos and important files remain accessible and are not locked behind a password in perpetuity.</p>
+<br><br><img src="img3.jpg" alt="Image 2" class="image"><br><br>
+<p>Plans for photos and videos that saved ‘in the cloud’ on social media and other online accounts can also be made. Planning might involve downloading a copy of your uploaded media and passing on a backup of the media to someone you trust. It may also involve curating your favourite media, printing a selection of photos, documenting your wishes within a social media will and granting account access to a third party.</p>
+<br><br><img src="img4.jpg" alt="Image 3" class="image"><br><br>
+<p><b>Making plans for your online accounts and safeguarding your digital legacy.</b></p>
+<br><br>
+<p>Making plans for your online accounts and digital legacy cannot be undertaken by a third party, plans should be made by you… You own the online accounts and devices where your personal photos, videos and other digital assets are held. You also know the password for these accounts. You might also own the photos, videos, money and credit held within them. Some solicitors and for profit organisations will charge a fee to ‘manage’ your digital accounts however this can cause confusion, financial loss and the loss of sentimental photos and videos. If you wouldn’t trust a stranger to organise your personal photos and your possessions of  monetary value you might not want to trust a stranger or third party organisation when making plans for your personal photos, videos and digital assets of monetary value.</p>
